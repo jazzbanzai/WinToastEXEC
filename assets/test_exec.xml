@@ -1,0 +1,20 @@
+<toast>
+  <visual>
+    <binding template="ToastGeneric">
+      <text>Command Execution Test</text>
+      <text>Click the button to schedule a reboot in 1 hour.</text>
+    </binding>
+  </visual>
+  <actions>
+    <!-- Execute shutdown command -->
+    <action 
+      content="Reboot Now" 
+      arguments="exec:shutdown -r -t 60" 
+      activationType="foreground" />
+
+    <action 
+      content="Cancel" 
+      arguments="dismiss" 
+      activationType="system" />
+  </actions>
+</toast>

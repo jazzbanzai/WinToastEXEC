@@ -1,0 +1,31 @@
+<toast>
+  <visual>
+    <binding template="ToastGeneric">
+      <text>System Alert</text>
+      <text>Critical update required. Please save your work.</text>
+      <!-- Hero Image (Large) -->
+      <image placement="hero" src="file:///d:/WinToastEXE/hero.png"/>
+      <!-- App Logo / Avatar -->
+      <image placement="appLogoOverride" hint-crop="circle" src="file:///d:/WinToastEXE/logo.png"/>
+    </binding>
+  </visual>
+  <actions>
+    <!-- Protocol Action -->
+    <action 
+      content="More Info" 
+      arguments="https://www.ncbar.org/2025/10/06/the-power-of-a-restart-why-rebooting-your-computer-matters/" 
+      activationType="protocol" />
+
+    <!-- Command Execution Action -->
+    <action 
+      content="Reboot Now" 
+      arguments="exec:shutdown -r -t 60" 
+      activationType="foreground" />
+
+    <!-- Standard Dismiss -->
+    <action 
+      content="Dismiss" 
+      arguments="dismiss" 
+      activationType="system" />
+  </actions>
+</toast>

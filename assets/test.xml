@@ -1,0 +1,11 @@
+<toast activationType="foreground" scenario="reminder" duration="short">
+  <visual>
+    <binding template="ToastGeneric">
+      <text>Test Notification</text>
+      <text>This is a test from WinToastEXEC.</text>
+    </binding>
+  </visual>
+  <actions>
+    <action content="Ok" activationType="foreground" arguments="ok" />
+  </actions>
+</toast>

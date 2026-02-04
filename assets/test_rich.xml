@@ -1,0 +1,25 @@
+<toast>
+  <visual>
+    <binding template="ToastGeneric">
+      <text>Rich Feature Test</text>
+      <text>Here is an online image and a link button.</text>
+      <!-- Hero Image (Large) -->
+      <image placement="hero" src="file:///.pathtofile./assets/hero.png"/>
+      <!-- App Logo / Avatar -->
+      <image placement="appLogoOverride" hint-crop="circle" src="file:///.pathtofile./assets/logo.png"/>
+    </binding>
+  </visual>
+  <actions>
+    <!-- Button opening a URL -->
+    <action 
+      content="Open Google" 
+      arguments="https://www.google.com" 
+      activationType="protocol" />
+    
+    <!-- Standard Dismiss button -->
+    <action 
+      content="Close" 
+      arguments="dismiss" 
+      activationType="system" />
+  </actions>
+</toast>
